@@ -22,7 +22,7 @@ else:
 
 ## How to run the tool
 
-Use the following below to run the tool, where &lt;slice&gt; specifies a well-formed JavaScript program slice to be analysed and &lt;pattern&gt; specifies a json file with the patterns of the vulnerabilites the tool will try to find. Examples of slices and patterns can be found in the [slices](./slices) folder.
+Use the command below to run the tool, where &lt;slice&gt; specifies a well-formed JavaScript program slice to be analysed and &lt;pattern&gt; specifies a json file with the patterns of the vulnerabilities the tool will try to find. Examples of slices and patterns can be found in the [slices](./slices) folder.
 
 `python ./js_analyser.py <slice> <pattern>`
 
